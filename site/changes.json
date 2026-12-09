@@ -1,1 +1,71 @@
-[]
+[
+  {
+    "time": "2026-12-09T09:48:40+09:00",
+    "source": "의약품 등",
+    "changes": [
+      {
+        "type": "변경",
+        "name": "(사)KOTITI시험연구원",
+        "fields": [
+          "fields",
+          "scope"
+        ]
+      },
+      {
+        "type": "변경",
+        "name": "한국한의약진흥원 (품질인증센터)",
+        "fields": [
+          "fields",
+          "tests"
+        ]
+      },
+      {
+        "type": "제외",
+        "name": "주식회사한국마스크시험원",
+        "fields": []
+      },
+      {
+        "type": "변경",
+        "name": "주식회사 파마엔텍",
+        "fields": [
+          "tests"
+        ]
+      },
+      {
+        "type": "변경",
+        "name": "㈜비바젠",
+        "fields": [
+          "tests"
+        ]
+      },
+      {
+        "type": "변경",
+        "name": "㈜포바이오코리아",
+        "fields": [
+          "tests"
+        ]
+      },
+      {
+        "type": "변경",
+        "name": "주식회사 렉스팜텍 기업부설연구소",
+        "fields": [
+          "tests"
+        ]
+      },
+      {
+        "type": "변경",
+        "name": "주식회사 아이큐에이",
+        "fields": [
+          "tests"
+        ]
+      },
+      {
+        "type": "변경",
+        "name": "㈜에스엘에스바이오",
+        "fields": [
+          "tests"
+        ]
+      }
+    ]
+  }
+]
